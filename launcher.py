@@ -9,10 +9,10 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 
 # === CONFIG: change these four to your repo/branch ===
-APP_NAME = "DemoApp"             # Folder name under %LOCALAPPDATA%
-OWNER    = "your-github-user"    # e.g. "utkarshgupta"
-REPO     = "your-repo"           # repo name
-BRANCH   = "main"                # branch to pull from
+APP_NAME = "testShippingApp"             # Folder name under %LOCALAPPDATA%
+OWNER    = "utkarshg17"    # e.g. "utkarshgupta"
+REPO     = "testShippingApp"           # repo name
+BRANCH   = "master"                # branch to pull from
 # ================================================
 
 ENTRY_PKG = "app"  # we run app/__main__.py
